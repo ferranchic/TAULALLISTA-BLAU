@@ -8,9 +8,38 @@ namespace TaulaLlista
     {
         static void Main(string[] args)
         {
+
+
+            int[] tt = { 1, 2, 3, 4, 5, 6, 7 };
+            TaulaLlista<int> tNomesLectura = new TaulaLlista<int>(tt,true);
+            TaulaLlista<int> tLecturaEscriptura = new TaulaLlista<int>(tt);
+            
+            tLecturaEscriptura.Add(8);
+            tNomesLectura.Add(8);
+
+            //int nValorsAMostrar = 3;
+            //int valorsMostrats = 0;
+            //IEnumerator enumT = t.GetEnumerator();
+            //while (enumT.MoveNext() && valorsMostrats < nValorsAMostrar)
+            //{ Console.WriteLine(enumT.Current);
+            //    valorsMostrats++;
+            //}
+
+
+            //enumT.Reset();
+            //while (enumT.MoveNext()) Console.WriteLine(enumT.Current);
+
             TaulaLlista<int> t2 = new TaulaLlista<int>();
             
-            for (int i = 0; i < 1000; i++) t2.Afegeix(i);
+            for (int i = 0; i < 1000; i++) t2.Afegeix(i+1);
+          //  Console.WriteLine(t2[20]);
+
+            int[] t = new int[1000];
+            for (int i=0;i<1000; i++ )  t[i] = i+1;
+            Console.WriteLine(t.Length);
+            Console.WriteLine(t[20]);
+
+
 
             Console.WriteLine(t2.Average());
             Console.WriteLine(t2.Skip(10).Take(5).Average());
@@ -29,6 +58,25 @@ namespace TaulaLlista
             {
                 Console.WriteLine(valor);
             }
+            foreach (string valor in tNoms)
+            {
+                Console.WriteLine(valor);
+            }
+
+            IEnumerator<string> enumeradorDeNoms= ((IEnumerable<string>)tNoms).GetEnumerator();
+            while (enumeradorDeNoms.MoveNext())
+            {
+                Console.WriteLine(enumeradorDeNoms.Current);    
+            }
+            //enumeradorDeNoms.Reset();
+
+            while (enumeradorDeNoms.MoveNext())
+            {
+                Console.WriteLine(enumeradorDeNoms.Current);
+            }
+
+
+
 
             List<string> llistaOrdenada= tNoms.OrderBy(x => x).ToList();
             Console.WriteLine("LLISTA ORDENADA");

@@ -5,11 +5,13 @@ using System.Text;
 
 namespace TaulaLlista
 {
-    public class TaulaLlista<T>: IEnumerable<T>
+    public class TaulaLlista<T>:  ICollection<T>
     {
         private T[] dades;
         private int nElem;
+        private bool readOnly=false;
         const int MIDAPERDEFECTE = 10;
+
 
         public TaulaLlista(int mida)
         {
@@ -21,13 +23,24 @@ namespace TaulaLlista
 
         }
         /// <summary>
+        /// rep un array no null ple d'elements i l'assigna a 
+        /// l'atribut dades de la taulallista
+        /// </summary>
+        /// <param name="dades"></param>
+        public TaulaLlista(T[] dades,bool nomesLectura=false)
+        {
+            this.dades = dades;
+            this.nElem=dades.Length;
+            this.IsReadOnly = nomesLectura;
+        }
+        /// <summary>
         /// Afegeix el valor a la següent posició lliure de l'array
         /// i incrementa el nombre d'elements
         /// Però abans de fer-ho comprova si l'array està ple.
         /// Si està ple, abans duplica la capacitat de l'array´.
         /// </summary>
         /// <param name="valor"></param>
-        public void Afegeix(T valor)
+        private void Afegeix(T valor)
         {
             if (ArrayPle) DuplicaCapacitat();
 
@@ -38,6 +51,14 @@ namespace TaulaLlista
         {
             get { return this.nElem == dades.Length;   }
         }
+
+        public int Count => throw new NotImplementedException();
+
+        public bool IsReadOnly
+        { get { return readOnly; } 
+          private set { readOnly = value; } 
+        }
+
         /// <summary>
         /// 1er)Crea un array temporal del doble de Length que dades
         /// 2n) Copia totes les dades de l'array dades a l'array temporal
@@ -145,13 +166,41 @@ namespace TaulaLlista
             throw new NotImplementedException();
         }
 
-            IEnumerator<T> IEnumerable<T>.GetEnumerator()
+        IEnumerator<T> IEnumerable<T>.GetEnumerator()
         {
             for (int i = 0; i < nElem; i++)
                 yield return dades[i];
         }
 
         IEnumerator IEnumerable.GetEnumerator()
+        {
+            throw new NotImplementedException();
+          
+        }
+
+        public void Add(T item)
+        {
+            if (this.IsReadOnly)
+                 throw new NotSupportedException("NO POTS AFEGIR ELEMENTS PQ LA TAULALLISTA ÉS DE NOMÉS LECTURA");
+            Afegeix(item);
+        }
+
+        public void Clear()   // Buida
+        {
+            throw new NotImplementedException();
+        }
+
+        public bool Contains(T item)   // Conte
+        {
+            throw new NotImplementedException();
+        }
+
+        public void CopyTo(T[] array, int arrayIndex)
+        {
+            throw new NotImplementedException();
+        }
+
+        public bool Remove(T item)   //Elimina
         {
             throw new NotImplementedException();
         }

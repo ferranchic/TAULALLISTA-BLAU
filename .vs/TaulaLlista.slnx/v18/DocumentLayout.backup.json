@@ -1,14 +1,14 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\DADES\\TAULALLISTA\\TaulaLlista\\",
+  "WorkspaceRootPath": "C:\\DADES\\TAULALLISTA-BLAU\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{EA16225A-1BAA-46B0-9B59-8D252338953D}|TaulaLlista\\TaulaLlista.csproj|c:\\dades\\taulallista\\taulallista\\taulallista\\taulallista.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{EA16225A-1BAA-46B0-9B59-8D252338953D}|TaulaLlista\\TaulaLlista.csproj|solutionrelative:taulallista\\taulallista.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{E138B5C4-D630-4D02-FBAD-BDA453DAD84E}|TaulaLlista\\TaulaLlista.csproj|c:\\dades\\taulallista-blau\\taulallista\\taulallista.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E138B5C4-D630-4D02-FBAD-BDA453DAD84E}|TaulaLlista\\TaulaLlista.csproj|solutionrelative:taulallista\\taulallista.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{EA16225A-1BAA-46B0-9B59-8D252338953D}|TaulaLlista\\TaulaLlista.csproj|c:\\dades\\taulallista\\taulallista\\taulallista\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{EA16225A-1BAA-46B0-9B59-8D252338953D}|TaulaLlista\\TaulaLlista.csproj|solutionrelative:taulallista\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{E138B5C4-D630-4D02-FBAD-BDA453DAD84E}|TaulaLlista\\TaulaLlista.csproj|c:\\dades\\taulallista-blau\\taulallista\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E138B5C4-D630-4D02-FBAD-BDA453DAD84E}|TaulaLlista\\TaulaLlista.csproj|solutionrelative:taulallista\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -26,21 +26,21 @@
             },
             {
               "$type": "Bookmark",
-              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
             },
             {
               "$type": "Bookmark",
-              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
             },
             {
               "$type": "Document",
               "DocumentIndex": 0,
               "Title": "TaulaLlista.cs",
-              "DocumentMoniker": "C:\\DADES\\TAULALLISTA\\TaulaLlista\\TaulaLlista\\TaulaLlista.cs",
+              "DocumentMoniker": "C:\\DADES\\TAULALLISTA-BLAU\\TaulaLlista\\TaulaLlista.cs",
               "RelativeDocumentMoniker": "TaulaLlista\\TaulaLlista.cs",
-              "ToolTip": "C:\\DADES\\TAULALLISTA\\TaulaLlista\\TaulaLlista\\TaulaLlista.cs",
+              "ToolTip": "C:\\DADES\\TAULALLISTA-BLAU\\TaulaLlista\\TaulaLlista.cs",
               "RelativeToolTip": "TaulaLlista\\TaulaLlista.cs",
-              "ViewState": "AgIAAI4AAAAAAAAAAAAkwFkAAABFAAAAAAAAAA==",
+              "ViewState": "AgIAAE8AAAAAAAAAAAAgwFUAAAAUAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-04-28T06:49:38.122Z",
               "EditorCaption": ""
@@ -49,11 +49,11 @@
               "$type": "Document",
               "DocumentIndex": 1,
               "Title": "Program.cs",
-              "DocumentMoniker": "C:\\DADES\\TAULALLISTA\\TaulaLlista\\TaulaLlista\\Program.cs",
+              "DocumentMoniker": "C:\\DADES\\TAULALLISTA-BLAU\\TaulaLlista\\Program.cs",
               "RelativeDocumentMoniker": "TaulaLlista\\Program.cs",
-              "ToolTip": "C:\\DADES\\TAULALLISTA\\TaulaLlista\\TaulaLlista\\Program.cs",
+              "ToolTip": "C:\\DADES\\TAULALLISTA-BLAU\\TaulaLlista\\Program.cs",
               "RelativeToolTip": "TaulaLlista\\Program.cs",
-              "ViewState": "AgIAAB0AAAAAAAAAAAAUwCAAAAAZAAAAAAAAAA==",
+              "ViewState": "AgIAAAEAAAAAAAAAAADwvxEAAAAMAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-04-28T06:46:26.978Z",
               "EditorCaption": ""
